@@ -1754,6 +1754,7 @@ body[data-mood="letter"] .card{ background-color:var(--paper-warm); }
       try {
         window.Kakao.Share.sendDefault({
           objectType: 'feed',
+                       throughTalk: false,
           content: {
             title: OG_TITLE,
             description: OG_DESC,
