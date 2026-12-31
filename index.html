@@ -1741,6 +1741,10 @@ body[data-mood="letter"] .card{ background-color:var(--paper-warm); }
   function sendKakaoShare() {
     var url = buildShareUrl();
     updateShareUrl();
+           if (url.length > 1400) {
+      copyShareLink('본문이 길어 전체 링크를 복사했어요! 카톡에 붙여 넣어 주세요.');
+      return;
+    }
     var key = String(window.KAKAO_JS_KEY || '').trim();
     if (!key || key.indexOf('__KAKAO') === 0) {
       shareWithoutKakao(url, NO_KAKAO_KEY_MSG);
