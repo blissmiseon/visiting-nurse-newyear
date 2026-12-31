@@ -1756,10 +1756,10 @@ body[data-mood="letter"] .card{ background-color:var(--paper-warm); }
             title: OG_TITLE,
             description: OG_DESC,
             imageUrl: ogImageUrl(),
-            link: { mobile: url, web: url }
+            link: { mobileWebUrl: url, webUrl: url }
           },
           buttons: [
-            { title: '연하장 열기', link: { mobile: url, web: url } }
+            { title: '연하장 열기', link: { mobileWebUrl: url, webUrl: url } }
           ]
         });
         setShareStatus('카카오톡으로 보낼 대화 상대를 골라 주세요.', 'ok');
