@@ -46,7 +46,8 @@
   window.SITE_URL = '';        /* 예: 'https://koyou-newyear.vercel.app' */
   window.KAKAO_JS_KEY = 'ebdeb8e2c9b19acb32c37f8fb1ad600e';    /* 예: 'a1b2c3d4e5f6...' (카카오 개발자 > 내 애플리케이션 > JavaScript 키) */
 </script>
-     if (window.Kakao && !Kakao.isInitialized() && window.KAKAO_JS_KEY) Kakao.init(window.KAKAO_JS_KEY);
+<script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script>
+<script>if (window.Kakao && !Kakao.isInitialized() && window.KAKAO_JS_KEY) Kakao.init(window.KAKAO_JS_KEY);</script>
 <style>
 /* ============================================================
    A look of its own
